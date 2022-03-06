@@ -2,9 +2,9 @@ Navigation Bar
 ***
 1. [Welcome page](https://github.com/AlCh440/Project2_CITM/wiki)
 
-2. [GDD (Game Design Document)](https://github.com/AlCh440/Project2_CITM/wiki/GDD(Game-Design-Document))
+2. [GDD (Game Design Document)](https://github.com/AlCh440/Project2_CITM/wiki/GDD-(Game-Design-Document))
 
-3. [TDD (Tech Design Document)](https://github.com/AlCh440/Project2_CITM/wiki/wiki/TDD(Tech-Design-Document))
+3. [TDD (Tech Design Document)](https://github.com/AlCh440/Project2_CITM/wiki/TDD-(Tech-Design-Document))
 
 4. [Production Plan](https://github.com/AlCh440/Project2_CITM/wiki/Production-Plan)
 
