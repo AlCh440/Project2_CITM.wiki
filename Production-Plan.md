@@ -1,1 +1,3 @@
-...
+- General Calendar of work: include every sprint and milestones for each version.
+- Record of the meetings and each Sprint. Log of average estimation deviation.
+- Risk and contingency list.
