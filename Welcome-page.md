@@ -1,12 +1,12 @@
 # MATUCANA STUDIOS – PROJECT II:
 
-Insert brief description of the game and the project
+Insert brief description of the game and the project...
 
 <p>&nbsp;</p>
 
 # Team Members
 
-Insert team photo
+Insert team photo...
 
 <p>&nbsp;</p>
 
