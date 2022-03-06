@@ -1,6 +1,6 @@
 Navigation Bar
 ***
-1. [Welcome page](https://github.com/IconicGIT/FinalPandemic/wiki/Home)
+1. [Welcome page](https://github.com/AlCh440/Project2_CITM/wiki)
 
 2. [GDD (Game Design Document)](https://github.com/IconicGIT/FinalPandemic/wiki/GDD-(Game-Design-Document))
 
