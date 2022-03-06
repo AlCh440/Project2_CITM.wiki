@@ -1,33 +1,37 @@
 # MATUCANA STUDIOS – PROJECT II:
 
+Insert brief description of the game and the project
+
 <p>&nbsp;</p>
 
 # Team Members
+
+Insert team photo
 
 <p>&nbsp;</p>
 
 # Team Roles
 
 - Team Lead: **Alexandre Carreras** [[ _TheGewehr_ ](https://github.com/TheGewehr)]:
-  - Main Responsible of                 Team cohesion, clear goals
+  - Main Responsible set clear goals and deal with team cohesion.
 
 - Code: **Albert Chica** [[ _AlCh440_ ](https://github.com/AlCh440)]:
-  - Main Responsible of            Review memory leaks, bugs, repository
+  - Main Responsible of reviewing memory leaks, bugs and repository.
 
 - Management: **Carlos Arnau** [[ _carlosarnau_ ](https://github.com/carlosarnau)]:
-  - Main Responsible of             Track of tasks and estimates
+  - Main Responsible of tasks track.
 
 - Design: **Oriol Via** [[ _guerra22_ ](https://github.com/guerra22)]:
-  - Main Responsible of Matucana's Team Management. Game mechanics, challenging features
+  - Main Responsible of the game mechanics adn adding challenging features.
 
 - Art: **Brandon Arandia** [[ _IconicGIT_ ](https://github.com/IconicGIT)]:
-  - Main Responsible of            Art cohesion, fx feedback
+  - Main Responsible of the art cohesion, fx and feedback.
 
 - UI: **Allen Bateman** [[ _allenbateman_ ](https://github.com/allenbateman)]:
-  - Main Responsible of           Responsiveness, feedback, ux
+  - Main Responsible of the esponsiveness, feedback and ux.
 
 - QA: **Juan Fernando** [[ _FernaToty_ ](https://github.com/FernaToty)]:
-  - Main Responsible of
+  - Main Responsible of bugs track and build delivery.
 
 <p>&nbsp;</p>
 
