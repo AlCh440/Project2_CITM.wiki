@@ -2,7 +2,7 @@ Navigation Bar
 ***
 1. [Welcome page](https://github.com/IconicGIT/FinalPandemic/wiki/Home)
 
-2. [GDD (Game Design Document)](https://github.com/IconicGIT/FinalPandemic/wiki/GDD(Game Design Document))
+2. [GDD (Game Design Document)](https://github.com/IconicGIT/FinalPandemic/wiki/GDD-(Game-Design-Document))
 
 3. [TDD (Tech Design Document)](https://github.com/IconicGIT/FinalPandemic/wiki/Design)
 
