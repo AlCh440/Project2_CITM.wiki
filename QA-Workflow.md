@@ -1,5 +1,3 @@
-# QA Workflow
-
 ## Workflows to be used:
 During our game production, we will be preparing firstly a one pitch presentation, just to “sell it” to an investor, in order to get funding to our game.
 
