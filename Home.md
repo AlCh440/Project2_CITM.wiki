@@ -1,16 +1,16 @@
-# MATUCANA STUDIOS – PROJECT II:
+## MATUCANA STUDIOS – PROJECT II:
 
 Insert brief description of the game and the project...
 
 <p>&nbsp;</p>
 
-# Team Members
+## Team Members
 
 Insert team photo...
 
 <p>&nbsp;</p>
 
-# Team Roles
+## Team Roles
 
 - Team Lead: **Alexandre Carreras** [[ _TheGewehr_ ](https://github.com/TheGewehr)]:
   - Main Responsible set clear goals and deal with team cohesion.
