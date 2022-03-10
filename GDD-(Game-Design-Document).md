@@ -1,1 +1,345 @@
-Your game pillars in diagram form and explained, narrative structure, controls and gameplay features. All maps drawn, all units / AI / buildings / items stats defined, solution to all quests and puzzles step by step. This is not a wishlist! Leave no questions unanswered.
+## Story
+### - Sinopsis
+In a desolate world, sinked by a powerful archmage who openly defies anyone who wants to restore the world to its old glory, a party of heroes decides to face him, these heroes proved to be worthy opponents, but not enough to end the archmage’s tale, the mague, please by their worthiness markes the with a special sell, sending the party to the past and making them forget their stories.
+After such encounter, the party awakes in a cave, without remembering who they are, decided to move forth, encountering a village, where after some time they recover their abilities, a local mague talks with them, reminding the who they are and offering to send them back to the future and fulfil their duty of ending the evil archmage.
+
+## Basic mechanics
+### - Off combat
+Movement: The player will be able to move freely around the level, he will move all the party with a single character.
+
+Interaction: 
+The player will be able to interact with locked doors by using a key on it’s inventory.
+The player will be able to interact with the NPCs to trade, talk and or acepct/decline quests.
+The player will be able to interact with triggers at the end of the levels in order to change between levels.
+The player will be able to pick up certain objects in the ground.
+The player will engage in combat by interacting with static hostile NPCs.
+
+### - On combat
+Turn based:
+The player will be able to manage it’s character during his turn, each turn each player's character can move a certain amount of tiles and make one action, the player can click on the character he wants to control, and he can end these after using all its actions/movement or selecting others.
+After that the enemy will engage the player and he will have to wait until his turn once again.
+
+Movement:
+The player’s characters will be able to move a certain amount of tile per turn, depending on the character’s movement, the characters won’t be able to move through walls or enemies/objects blocking the path.
+The player will have certain advantages/disadvantages depending on the terrain he is located. 
+The player will be able to use one action per turn, these action can be:
+Use a certain skill on himself/allies or foes.
+Use a certain item on himself/allies or foes.
+Attack an enemy with the weapon that is currently equipped.
+Defend, which increases the character’s defence points.
+
+UI
+
+Main menu:
+
+The main menu:
+In these menu the player can access the following buttons:
+New game: These button will be used to start a new story from scratch.
+Load game: These button will load the current save file.
+Settings: These button will lead to the settings menu, these menu will allow to lower or raise the sound/music volume.
+Exit game: These button will exit the game.
+
+In game menu
+
+The player will have two main menus out of combat, the options menu and the game menu.
+
+Options:
+In these menu the player can access the following buttons:
+These button will load the current save file.
+Save game: The player saves the game
+Settings: These button will lead to the settings menu, these menu will allow to lower or raise the sound/music volume.
+Exit game: These button will exit the game.
+
+Game menu:
+The game menu will have the following buttons:
+Characters: In this menu the player can see his character's stats.
+Equip: In this menu the player can equip the characters with one weapon and one armour.
+Items: In these menus the player can use items on any character and see them.
+
+On combat
+
+During the combat the player will have a UI which allows him to track the character HP and mana of each character, he can access an item menu if he chooses the item action on a character. 
+
+
+
+
+Characters
+
+Major characters
+
+The party:
+
+The party will contain three characters which will be controlled by the player, the knight, the ranger and the mague.
+The party is a group of elite warriors that was sent by their kingdom to face the archmage and restore the world to its old glory.
+
+Knight: The knight is the tank of the party, mainly focused on resisting great amounts of damage.
+
+Stats:
+Health - 100
+Mana -  50
+
+Habilities:
+
+Taunt: Provokes an enemy to attack you.
+Damage: none
+Duration: 3 turns
+Attack type: Unic target
+Target: enemy
+Range: 10 tiles
+Mana cost:10
+
+Bind: Binds your health to an allys, causing that all the incoming damage to that ally is passed on to your health.
+Damage: none
+Duration: 3 turns
+Attack type: Unic target
+Target: ally
+Range: 20 tiles
+Mana cost:10
+
+
+
+
+
+
+
+Concussion: Hit an enemy on the head, leaving it confused and unavailable to atack.
+Damage: 20
+Duration: 1 turn
+Attack type: single
+Target: enemy
+Range: 1 tale
+Mana cost: 10
+
+Ranger: These heroe is based on causing damage from afar.
+Stats:
+Health - 75
+Mana -  75
+
+Habilities:
+
+Precision strike: A range attack that reaches way further than any regular atack.
+Damage: 25
+Duration: -
+Attack type: single
+Target: enemy
+Range: 20 tiles
+Mana cost: 10
+
+Multishot: Fire three arrows at a time
+Damage: 10x3
+Duration: -
+Attack type: multi/single
+Target: enemy
+Range: 10 tiles
+Mana cost: 25
+
+Powerful strike: A powerful shot
+Damage: 50
+Duration: -
+Attack type: single
+Target: enemy
+Range: 15 tiles
+Mana cost: 15
+
+
+
+
+
+
+
+Mage:
+Stats:
+Health - 50
+Mana -  100
+
+Habilities:
+
+Magic missile: A weak spell used by many mages
+Damage: 15
+Duration: -
+Attack type: single
+Target: enemy
+Range: 15
+Mana cost: 5
+
+Heal: Heal a target
+Heal: 20
+Duration: -
+Attack type: single
+Target: ally
+Range: 15 
+Mana cost: 15
+
+Powerful strike: A powerful shot
+Damage: 50
+Duration: -
+Attack type: single
+Target: enemy
+Range: 15 tiles
+Mana cost: 15
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The archmage
+
+The archmagus is a powerful mage, these mague obtained all his powers in his long life span, due to all the time he have existed he have grown a particular interest towards battle, and is now in serc for worthy opponents.
+
+Stats:
+Health - 500
+Mana - none
+Basic atack - 25
+
+Habilities:
+
+Fireball: You cast a fireball on to the enemy
+Damage:25
+Duration: Fire
+Attack type: AoE(5 tiles)
+Target:any
+Range: 20 tiles
+Mana cost: -
+
+Powerful strike: A powerful shot
+Damage: 50
+Duration: -
+Attack type: single
+Target: enemy
+Range: 15 tiles
+Mana cost: -
+
+Concussion: Hit an enemy on the head, leaving it confused and unavailable to atack.
+Damage: 20
+Duration: 1 turn
+Attack type: single
+Target: enemy
+Range: 1 tale
+Mana cost: -
+
+
+
+
+
+
+
+
+Secondary characters
+
+Enemies:
+
+Rat (lvl 1, 2 and 3)
+Stats:
+Health - 10
+Mana - none
+Basic atack - 5
+
+Goblin(lvl 2 and 3)
+Stats:
+Health - 25
+Mana - none
+Basic atack - 10
+
+Timeless bug (lvl 4 and 5)
+Stats:
+Health - 50
+Mana - none
+Basic atack - 15
+
+Endless knight (lvl5)
+Stats:
+Health - 100
+Mana - none
+Basic atack - 20
+
+Items
+
+Old sword: Garants a basic attack of 5
+
+Longsword: Garants a basic attack of 10
+
+Greatsword: Garants a basic attack of 15
+
+Old Bow: Garants a basic attack of 10
+
+Longbow: Garants a basic attack of 15
+
+Mighty bow: Garants a basic attack of 2
+Maps
+
+Level 1: The fall
+
+
+
+Level 2: Green path
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Level 3: The village
+
+Level 4: The ruins
+
+Level 5: Fractured road
+
+Level 6: Dragon’s mountain
+
+
+
+name: description
+Damage:
+Duration:
+Attack type:
+Target:
+Range:
+Mana cost:
+
