@@ -37,7 +37,7 @@ Insert team photo...
 
 # Section Index
 
-1. [Welcome page](https://github.com/AlCh440/Project2_CITM/wiki/Welcome-Page)
+1. [Home](https://github.com/AlCh440/Project2_CITM/wiki/Home)
 
 2. [GDD (Game Design Document)](https://github.com/AlCh440/Project2_CITM/wiki/GDD-(Game-Design-Document))
 
