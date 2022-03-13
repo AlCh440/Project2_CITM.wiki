@@ -14,11 +14,7 @@
 
 5. [Meetings](https://github.com/AlCh440/Project2_CITM/wiki/Production-Plan#meetings)
 
-
 ----------------------------------------------------------
-
-<p>&nbsp;</p>
-
 
 ## Calendar
 At the start of the project we had the question that what platform we were going to use to organize our Calendar along the development of the game. And after exploring some options we decided to end up using HacknPlan, because it was a unexplored ground which supposed a challenge for us and also because it offered us what we needed to suceed with our production plan.
@@ -42,6 +38,7 @@ Keeping in mind the time we have until the Gold Verion game launch and every ass
 
 <img src="https://github.com/AlCh440/Project2_CITM/blob/d25028fe0d27747d2d7ed42fd68d2c9be5c0c77a/wiki_media/ganttchart.png" width=1000 align=middle>
 <img src="https://github.com/AlCh440/Project2_CITM/blob/e1625914292e1a7810041a441383b89100fcd0ed/wiki_media/ganttchart2.png" width=1000 align=middle>
+[Link to Gantt Chart](https://docs.google.com/spreadsheets/d/1sJ0IF8T25NRfGn0J0aUzqfhdI-t5MnFAwZhb3dbutBg/edit#gid=805317574)
 
 <p>&nbsp;</p>
 
