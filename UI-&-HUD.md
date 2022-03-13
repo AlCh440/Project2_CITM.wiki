@@ -21,13 +21,24 @@ From the technical point of view the Ui managment will have a centralized system
 
 ## UI Wireframes
 
+### Main Menu
+
 <img src="https://github.com/AlCh440/Project2_CITM/blob/main/wiki_media/UI/Mian%20Menu.png" width=500 align=middle>
+
+### Game Over
 
 <img src="https://github.com/AlCh440/Project2_CITM/blob/main/wiki_media/UI/GameOverMenu.png" width=500 align=middle>
 
+### Settings Menu
+
 <img src="https://github.com/AlCh440/Project2_CITM/blob/main/wiki_media/UI/Settingsmenu.png" width=500 align=middle>
 
+### Pause Menu
+
 <img src="https://github.com/AlCh440/Project2_CITM/blob/main/wiki_media/UI/PauseMenu.png" width=500 align=middle>
+
+
+### Inventory
 
 <img src="https://github.com/AlCh440/Project2_CITM/blob/main/wiki_media/UI/Inventory.png" width=500 align=middle>
 
