@@ -30,13 +30,12 @@ PHOTO
 ##### Milestones
 With the objective to not lose track of our progress and keep up with our Sprint schedule, we decided to set little milestones every week. Each of those little milestones will be distributed and then checked/redistributed in a face-to-face meeting that will take place every Friday at 01:00 pm.
 
-
 PHOTO
 
 <p>&nbsp;</p>
 
 ## Gantt chart
-
+Keeping in mind the time we have until the Gold Verions game launch and every deliver that we have to archieve during that path. We created a Gantt chart to be aware when we have to start working on each task and the time we have to complete it. But as you can imagine this Grantt chart is not definitve, as after the finshing with a Sprint some tasks may be rescheduled.
 
 <p>&nbsp;</p>
 
