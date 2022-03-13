@@ -114,7 +114,7 @@ Medium
 Low
 </td>
 <td>
-During the recap of every Friday will be rescheduled and the members responsible of that task will be warned the impact that not completing Milestones at time could have over the Project.
+During the meeting of every Friday will be rescheduled and the members responsible of that task will be warned the impact that not completing Milestones at time could have over the Project.
 </td>
 </tr>
 
@@ -138,10 +138,10 @@ Members in charge of art will be warned about the situation, and depending of it
 Commit error.
 </td>
 <td>
-High
+Medium
 </td>
 <td>
-Medium
+Very High
 </td>
 <td>
 The QA responsible will talk with the members responsibles of the problems and together they will fix the error using the last commit done before that.
@@ -153,10 +153,10 @@ The QA responsible will talk with the members responsibles of the problems and t
 Some features of the game are harder than expected to implement.
 </td>
 <td>
-Low
+Low/Medium
 </td>
 <td>
-Medium
+High
 </td>
 <td>
 The group will have a meeting to discuss whether we can fix the problem in time, the priority of each feature and consider other ways to complete the task.
@@ -168,7 +168,7 @@ The group will have a meeting to discuss whether we can fix the problem in time,
 Map randomness and game logic issues.
 </td>
 <td>
-Low
+Medium
 </td>
 <td>
 Really High
