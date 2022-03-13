@@ -41,7 +41,7 @@ With the objective to not lose track of our progress and keep up with our Schedu
 Keeping in mind the time we have until the Gold Verion game launch and every assignment that we have to deliver along the way. We created a Gantt Chart to be aware when we have to start working on each task and the time we have to complete it. But as you can imagine this Grantt Chart is not definitve, as after the deliver of an assingment some tasks may be rescheduled.
 
 <img src="https://github.com/AlCh440/Project2_CITM/blob/d25028fe0d27747d2d7ed42fd68d2c9be5c0c77a/wiki_media/ganttchart.png" width=1000 align=middle>
-<img src="https://github.com/AlCh440/Project2_CITM/blob/d25028fe0d27747d2d7ed42fd68d2c9be5c0c77a/wiki_media/ganttchart2.png" width=1000 align=middle>
+<img src="https://github.com/AlCh440/Project2_CITM/blob/e1625914292e1a7810041a441383b89100fcd0ed/wiki_media/ganttchart2.png" width=1000 align=middle>
 
 <p>&nbsp;</p>
 
