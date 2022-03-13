@@ -6,9 +6,8 @@ The art composition for the UI elements will be of wood, stone and paper texture
 
 The elements as buttons will have a stone like texture while panel borders will have a wooden texture and the panel background a paper texture.
 
-Example:
 
-
+<img src="https://github.com/AlCh440/Project2_CITM/blob/main/GameName/Output/Assets/Sprites/UI/GUI_2x.png" width=500 align=middle>
 
 
 
