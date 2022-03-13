@@ -35,7 +35,9 @@ Insert team photo...
 
 <p>&nbsp;</p>
 
-## Section Index
+----------------------------------------------------------
+
+### Section Index
 
 1. [Home](https://github.com/AlCh440/Project2_CITM/wiki/Home)
 
