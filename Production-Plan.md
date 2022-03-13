@@ -22,7 +22,7 @@
 At the start of the project we had the question that what platform we were going to use to organize our Calendar along the development of the game. And after exploring some options we decided to end up using HacknPlan, because it was a unexplored ground which supposed a challenge for us and also because it offered us what we needed to suceed with our production plan.
 
 ### Sprints
-To develop our game “      ”, we defined four big Sprints to fulfill before the game launch. Those 4 Sprints are: Concept Discovery, Vertical Slice, Alpha Version and Gold Version.
+To develop our game “The ever told quest", we defined 4 big Sprints to fulfill before the game launch. Those 4 Sprints are: Concept Discovery, Vertical Slice, Alpha Version and Gold Version.
 
 PHOTO
 
@@ -187,3 +187,4 @@ As the team consider it's a very important game feature, the success in completi
 <p>&nbsp;</p>
 
 ## Meetings
+Our team meetings consisted  brainstorming,
