@@ -44,6 +44,8 @@ From the technical point of view the Ui managment will have a centralized system
 
 ## HUD Wireframes
 
+### Game HUD
+
 <img src="https://github.com/AlCh440/Project2_CITM/blob/main/wiki_media/UI/WorldHUD.png" width=500 align=middle>
 
 ## UI Workflow
