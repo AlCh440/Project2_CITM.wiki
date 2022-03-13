@@ -18,4 +18,7 @@ From the technical point of view the Ui managment will have a centralized system
 
 ## UI Wirefrrames
 
+<img src="https://github.com/AlCh440/Project2_CITM/blob/6c66b172c077c004440d24aa87080906458a8e05/wiki_media/UI/Inventory.png" width=500 align=middle>
+
+
 ## HUD Wireframes
