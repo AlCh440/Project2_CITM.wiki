@@ -33,14 +33,22 @@ With the objective to not lose track of our progress and keep up with our Schedu
 
 <p>&nbsp;</p>
 
+* [Link to the HacknPlan](https://app.hacknplan.com/p/162707/kanban?categoryId=0&boardId=435480)
+
+<p>&nbsp;</p>
+
 ## Gantt Chart
 Keeping in mind the time we have until the Gold Verion game launch and every assignment that we have to deliver along the way. We created a Gantt Chart to be aware when we have to start working on each task and the time we have to complete it. But as you can imagine this Grantt Chart is not definitve, as after the deliver of an assingment some tasks may be rescheduled.
 
 <img src="https://github.com/AlCh440/Project2_CITM/blob/d25028fe0d27747d2d7ed42fd68d2c9be5c0c77a/wiki_media/ganttchart.png" width=1000 align=middle>
 <img src="https://github.com/AlCh440/Project2_CITM/blob/e1625914292e1a7810041a441383b89100fcd0ed/wiki_media/ganttchart2.png" width=1000 align=middle>
-[Link to Gantt Chart](https://docs.google.com/spreadsheets/d/1sJ0IF8T25NRfGn0J0aUzqfhdI-t5MnFAwZhb3dbutBg/edit#gid=805317574)
 
 <p>&nbsp;</p>
+
+* [Link to the Gantt Chart](https://docs.google.com/spreadsheets/d/1sJ0IF8T25NRfGn0J0aUzqfhdI-t5MnFAwZhb3dbutBg/edit#gid=805317574)
+
+<p>&nbsp;</p>
+
 
 ## Risk and contingency list
 
@@ -184,6 +192,7 @@ As the team consider it's a very important game feature, the success in completi
 </table>
 
 <p>&nbsp;</p>
+
 
 ## Meetings
 To empower the creativity and spontaneity of our game ideas, our meetings procedure has been constructed around writing and structuring the ideas in a whiteboard. Like that we can have a general idea of our past and future decisions and we never miss out anything. At first we though about writin reports for every session, but we end up recognizing that maybe for our way to think might be useless.
