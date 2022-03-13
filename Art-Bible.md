@@ -2,7 +2,7 @@ As under the artistic part of this project, my main mission regarding art is to 
 
 # Environments
 
-The main feature of our game is the story, which presents a clear duality in the player's environment as he progresses through the levels. This is noticeably visible when comparing the scenarios the player visits before and after the middle of the game:
+The main feature of our game is the story, which presents a clear duality in the player's environment as they progresses through the levels. This is noticeably visible when comparing the scenarios the player visits before and after the middle of the game:
 
 ## Levels 1 - 2
 At the beginning (levels 1 - 2) the environment, despite being a cave, is presented as a green and exuberant place, full of life, greens, yellows, shites and blues fill the place. The concept arts of this first stage are based on fantastic caves and forests, impossible in the real world.
