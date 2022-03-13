@@ -195,4 +195,16 @@ As the team consider it's a very important game feature, the success in completi
 
 
 ## Meetings
-To empower the creativity and spontaneity of our game ideas, our meetings procedure has been constructed around writing and structuring the ideas in a whiteboard. Like that we can have a general idea of our past and future decisions and we never miss out anything. At first we though about writin reports for every session, but we end up recognizing that maybe for our way to think might be useless.
+To empower the creativity and spontaneity of our game ideas, our meetings procedure has been constructed around writing and structuring the ideas in a whiteboard. Like that we can have a general idea of our past and future decisions and we never miss out anything. At first we though about writin reports for every session, but we end up realizing that maybe for our way to think might be useless.
+
+Meeting I whiteboard
+
+<img src="https://github.com/AlCh440/Project2_CITM/blob/b49bb0282d0a5f68a401e9f8c14e0c59b0865974/wiki_media/meeting1.jpg" width=500 align=middle>
+
+<p>&nbsp;</p>
+
+Meeting II whiteboard
+
+<img src="https://github.com/AlCh440/Project2_CITM/blob/b49bb0282d0a5f68a401e9f8c14e0c59b0865974/wiki_media/meeting2.jpg" width=500 align=middle>
+
+<p>&nbsp;</p>
