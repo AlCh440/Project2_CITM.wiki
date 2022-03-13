@@ -16,6 +16,6 @@ From the technical point of view the Ui managment will have a centralized system
 
 
 
-## UI mock-up
+## UI Wirefrrames
 
-## HUD mock-up
+## HUD Wireframes
