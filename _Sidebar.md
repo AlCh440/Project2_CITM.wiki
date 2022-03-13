@@ -8,7 +8,7 @@ Navigation Bar
 
 4. [Production Plan](https://github.com/AlCh440/Project2_CITM/wiki/Production-Plan)
 
-5. [GUI Design Document](https://github.com/AlCh440/Project2_CITM/wiki/GUI-Design-Document)
+5. [GUI Design Document](https://github.com/AlCh440/Project2_CITM/wiki/UI-&-HUD)
 
 6. [Art Bible](https://github.com/AlCh440/Project2_CITM/wiki/Art-Bible)
 
