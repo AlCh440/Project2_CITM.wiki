@@ -7,27 +7,24 @@ Finally we will be releasing a 30 min gameplay to finally show how our game work
 
 <p>&nbsp;</p>
 
+
 ## Software and delivery protocol:
 The software that we will be using to test and to code our game will be visual studio. With that program we will be constantly trying the game in order to see what works and what not. Is quite useful because it notifies you in what part of the code, is breaking, so it makes more intuitive and easy, to see when the code is nor working properly.
 
 For the milestone delivery protocol, we are actually using hacknplan, in which our manager has distributed in weeks, and in different sections the work that must be done for the different days. Every task has a different timer, in order to remember you when you should be delivering your part of the project, and the tasks can also be easily assigned to the different teammates.
 
-<p>&nbsp;</p>
-
 <img src="https://github.com/AlCh440/Project2_CITM/blob/7c3b6d971e1bea70096bd914dae681421d700e5e/wiki_media/hacknPlan.png" width=1000 align=middle>
 
 <p>&nbsp;</p>
-<p>&nbsp;</p>
+
 
 ## Process for quality testing:
 For a good quality testing for our game we will use the GTLC(game testing life cycle), which consists in 6 different phases. In which we will be creating  the initial plan of what you’re going to do, and after that prepare the environment to test. Then, we will start executing the test, reporting the bugs, and  waiting for them to be fixed or just fixed by the game tester, finally repeat the cycle.
 
-<p>&nbsp;</p>
-
 <img src="https://github.com/AlCh440/Project2_CITM/blob/7c3b6d971e1bea70096bd914dae681421d700e5e/wiki_media/GTLC.png" width=1000 align=middle>
 
 <p>&nbsp;</p>
-<p>&nbsp;</p>
+
 
 ## The process detailed is the following:
 ### 1. Plan
