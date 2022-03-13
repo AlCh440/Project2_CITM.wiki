@@ -178,12 +178,6 @@ As the team consider it's a very important game feature, the success in completi
 
 </table>
 
-
-<p>&nbsp;</p>
-
-## Budget
-
-
 <p>&nbsp;</p>
 
 ## Meetings
