@@ -34,3 +34,23 @@ From the technical point of view the Ui managment will have a centralized system
 ## HUD Wireframes
 
 <img src="https://github.com/AlCh440/Project2_CITM/blob/main/wiki_media/UI/WorldHUD.png" width=500 align=middle>
+
+## UI Workflow
+
+### Game loop
+
+<img src="https://github.com/AlCh440/Project2_CITM/blob/main/wiki_media/UI/MainGameLoop.png" width=500 align=middle>
+
+### In game
+
+<img src="https://github.com/AlCh440/Project2_CITM/blob/main/wiki_media/UI/InGame.png" width=500 align=middle>
+
+### Pause Menu
+
+<img src="https://github.com/AlCh440/Project2_CITM/blob/main/wiki_media/UI/PauseMenuWorkflow.png" width=500 align=middle>
+
+### Settings Menu
+
+<img src="https://github.com/AlCh440/Project2_CITM/blob/main/wiki_media/UI/SettingsMenuWorkflow.png" width=500 align=middle>
+
+
