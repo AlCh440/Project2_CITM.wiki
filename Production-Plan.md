@@ -206,6 +206,7 @@ Meeting I whiteboard
 Meeting II whiteboard
 
 <img src="https://github.com/AlCh440/Project2_CITM/blob/b49bb0282d0a5f68a401e9f8c14e0c59b0865974/wiki_media/meeting2.jpg" width=500 align=middle>
-A
+
+DFDFDF
 
 <p>&nbsp;</p>
