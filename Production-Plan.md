@@ -1,5 +1,3 @@
-# Production Plan 
-
 ### Section Index:
 
 1. [Calendar](https://github.com/AlCh440/Project2_CITM/wiki/Production-Plan#calendar)
