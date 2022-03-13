@@ -36,3 +36,5 @@ Insert brief description of the game and the project...
 
 - QA: **Juan Fernando** [[ _FernaToty_ ](https://github.com/FernaToty)]:
   - Main Responsible of bugs track and build delivery.
+
+<p>&nbsp;</p>
