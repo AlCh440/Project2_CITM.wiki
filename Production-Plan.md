@@ -24,16 +24,19 @@ At the start of the project we had the question that what platform we were going
 ### Sprints
 To develop our game “The ever told quest", we defined 4 big Sprints to fulfill before the game launch. Those 4 Sprints are: Concept Discovery, Vertical Slice, Alpha Version and Gold Version.
 
-PHOTO
+<img src="https://github.com/AlCh440/Project2_CITM/blob/6750eeff65af7225ca5673643857afdae63fba1f/wiki_media/sprints.png" width=100align=middle>
+
+<p>&nbsp;</p>
+
 
 ### Milestones
 With the objective to not lose track of our progress and keep up with our Schedule, we decided to set little milestones every week. And each of those little milestones will be distributed and then checked/redistributed in a face-to-face meeting that will take place every Friday at 01:00 pm.
 
-PHOTO
+<img src="https://github.com/AlCh440/Project2_CITM/blob/6750eeff65af7225ca5673643857afdae63fba1f/wiki_media/milestonesmap.png" width=100align=middle>
 
 <p>&nbsp;</p>
 
-## Gantt chart
+## Gantt Chart
 Keeping in mind the time we have until the Gold Verion game launch and every assignment that we have to deliver along the way. We created a Gantt Chart to be aware when we have to start working on each task and the time we have to complete it. But as you can imagine this Grantt Chart is not definitve, as after the deliver of an assingment some tasks may be rescheduled.
 
 <p>&nbsp;</p>
