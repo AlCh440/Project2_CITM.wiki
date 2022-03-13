@@ -1,3 +1,35 @@
+## Game pillars
+
+### Strategy based combat
+
+The combat for our game is mainly based on a strategic focus, where you will have a specialized party, in which each member will play one important role, there will be three roles in the team, the tank, as the knight, the area damage and sustained, as the mage, and the long distance damage, as the ranger.
+Aside from the role based strategy we will have a combat map  in which the party members and enemies will be able to move around, encouraging the player to locate his characters in strategic formation in order to protect the weakest members of the party.
+
+### Replayability
+
+Due to the loop narrative we have within the game’s story, we have a special type of replayability, it depends on the player’s actions, in case the player is defeated he will have to play the loop all over again, but with the experience he learned from the first play, until he manages tom defeat the boss and free himself from it.
+
+### Exploration
+
+
+Our game is an RPG, in which basically you have to complete quests and principally explore the different backgrounds that are presented within the game.
+
+### Omniscient Villain
+
+
+One of the main characteristics that our game has is a god like narrator, in our case, a villain which during the quest will be presenting some charismatic occurrences alongside with our story, and some obstacles.
+
+### Critic to a conventional RPG
+
+
+In these games we want to make a taunt towards generic RPG games, which tend to fall in stereotypes, so we decided to take most of the generic stereotypes and put them in evidence.
+
+
+
+
+
+
+
 ## Story
 ### - Sinopsis
 In a desolate world, sinked by a powerful archmage who openly defies anyone who wants to restore the world to its old glory, a party of heroes decides to face him, these heroes proved to be worthy opponents, but not enough to end the archmage’s tale, the mague, please by their worthiness markes the with a special sell, sending the party to the past and making them forget their stories.
