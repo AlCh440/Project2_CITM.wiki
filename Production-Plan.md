@@ -134,6 +134,7 @@ High
 Low
 </td>
 <td>
+Copy
 Members in charge of art will be warned about the situation, and depending of it's priority, an extra milestone will be scheduled to solve the problem.
 </td>
 </tr>
@@ -188,4 +189,4 @@ As the team consider it's a very important game feature, the success in completi
 <p>&nbsp;</p>
 
 ## Meetings
-Our team meetings consisted  brainstorming,
+To empower the creativity and spontaneity of our game ideas, our meetings procedure has been constructed around writing and structuring the ideas in a whiteboard. Like that we can have a general idea of our past and future decisions and we never miss out anything. At first we though about writin reports for every session, but we end up recognizing that maybe for our way to think might be useless.
