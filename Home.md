@@ -1,6 +1,6 @@
 # MATUCANA STUDIOS – PROJECT II
 
-<img src="https://github.com/AlCh440/Project2_CITM/blob/6c66b172c077c004440d24aa87080906458a8e05/wiki_media/teamlogo1.png" width=275 align=left>
+<img src="https://github.com/AlCh440/Project2_CITM/blob/2c236729e694ab5536cbaf249024cda024a52ce2/wiki_media/teamlogo1.png" width=275 align=left>
 
 Matucana Studios is a group of seven students coursing the second year Bachelor's degree in Video Game Design and Development at UPC university. In this subject, Project II, we will create an RPG turn based videogame using all the concepts and resources leaned until now.
 
