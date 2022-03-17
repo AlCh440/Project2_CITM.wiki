@@ -21,7 +21,7 @@ After such encounter, the party awakes in a cave, without remembering who they a
 
 ## Team Members
 
-<img src="https://github.com/AlCh440/Project2_CITM/blob/2d358889eea2e16f67d3a1cd906774fc0d544c2a/wiki_media/teamphoto.jpg" width=500 align=middle>
+<img src="https://github.com/AlCh440/Project2_CITM/blob/e58f98a68d8a7e3b14f8ffc887b81826ba2106f8/wiki_media/teamphoto.jpg" width=500 align=middle>
 
 <p>&nbsp;</p>
 
