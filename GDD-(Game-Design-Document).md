@@ -59,7 +59,7 @@ In this level the player can face a group of enemies with the new teammate, the 
 Visuals:
 In this level the player will be able to feel that the cavern is lifly, in order to make a parallelism with level 5, which is the opposite.
 
-Level 3: The village
+- Level 3: The village
 
 Narrative: 
 In these level the heroes arrive to the underground village, where they will spend most of their time, the player will see the surrounding areas, and talk with the townsfolk, where he will be pointed in to the direction of the castle, when the party arrives they will find the last member of the group, the mague, who is talking with the general of the village.
@@ -72,7 +72,7 @@ On these levels the players can level up, accept quests, and purchase items, in 
 Visuals:
 An underground village, in conflict with a minor faction of goblins.
 
-Level 4: The ruins
+- Level 4: The ruins
 
 Narrative:
 In this level the player crosses some abandoned ruins, which look familiar to them, basically being the ruins from the same village they were previously.
