@@ -38,7 +38,7 @@ After such encounter, the party awakes in a cave, without remembering who they a
   - Main Responsible of tasks track.
 
 - Design: **Oriol Via** [[ _guerra22_ ](https://github.com/guerra22)]:
-  - Main Responsible of the game mechanics adn adding challenging features.
+  - Main Responsible of the game mechanics and adding challenging features.
 
 - Art: **Brandon Arandia** [[ _IconicGIT_ ](https://github.com/IconicGIT)]:
   - Main Responsible of the art cohesion, fx and feedback.
