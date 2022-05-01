@@ -35,6 +35,77 @@ In these games we want to make a taunt towards generic RPG games, which tend to 
 In a desolate world, sinked by a powerful archmage who openly defies anyone who wants to restore the world to its old glory, a party of heroes decides to face him, these heroes proved to be worthy opponents, but not enough to end the archmage’s tale, the mague, please by their worthiness markes the with a special sell, sending the party to the past and making them forget their stories.
 After such encounter, the party awakes in a cave, without remembering who they are, decided to move forth, encountering a village, where after some time they recover their abilities, a local mague talks with them, reminding the who they are and offering to send them back to the future and fulfil their duty of ending the evil archmage.
 
+### - Maps
+
+- Level 1: The Fall
+
+Narrative:
+On The Fall the player starts the story, after falling from the upper level “Dragon’s cliff” marked by the archmage “Anmague”, our heroes are sent to the past, where they have been scattered around, in these level the hero knight awakes without memory and confused and will have to find a way out.
+
+Design:
+This level is merely introductory, where the player is taught the basics and can try to combat the system.
+
+Visuals:
+This map is mainly illuminated by a main focus unseen coming from the hole where the hero falls, also there are water sources around and a clear path to follow.
+
+- Level 2: Green path
+
+Narrative:
+On this level the player must cross a life path, filled with hostile entities, also in this level he will team up with his forgotten team member the archer.
+
+Design:
+In this level the player can face a group of enemies with the new teammate, the archer, to see how the mechanics work with more than one character on the team.
+
+Visuals:
+In this level the player will be able to feel that the cavern is lifly, in order to make a parallelism with level 5, which is the opposite.
+
+Level 3: The village
+
+Narrative: 
+In these level the heroes arrive to the underground village, where they will spend most of their time, the player will see the surrounding areas, and talk with the townsfolk, where he will be pointed in to the direction of the castle, when the party arrives they will find the last member of the group, the mague, who is talking with the general of the village.
+After the presentations and talking about their  situation the general gives the party an offer, if they slay the king goblin that is harassing the village they will be guaranteed a visit with a powerful Archmage that might be able to help the party with their situation.
+After the quest the party can be introduced to the Archmage, who will tell them who they were and offer them a way to return to the future, after accepting the party can access the next level.
+
+Design:
+On these levels the players can level up, accept quests, and purchase items, in these levels the players can have freedom of choice.
+
+Visuals:
+An underground village, in conflict with a minor faction of goblins.
+
+Level 4: The ruins
+
+Narrative:
+In this level the player crosses some abandoned ruins, which look familiar to them, basically being the ruins from the same village they were previously.
+
+Design:
+In this level the player will see the ageing of the village and world, due to the consequences of the villain.
+
+Visuals:
+Ruins of the old village, with debris.
+
+- Level 5: Aged Path
+
+Narrative:
+An old path, which now reveals a secret way, and shows a little more the decay of the environment.
+
+Design:
+Here the player will be met with some strong NPCS to see if he is ready for these areas of the game.
+
+Visuals:
+A decayed version of level 2.
+
+- Level 6: Dragon’s cliff
+
+Narrative:
+The top of the mountain in which the party will face their destiny.
+
+Design:
+The player faces the final boss of the game.
+
+Visuals:
+The top of the mountain, decayed and darkened by the powers of the evil Archmage.
+
+
 ## Basic mechanics
 ### - Off combat
 Movement: The player will be able to move freely around the level, he will move all the party with a single character.
@@ -62,14 +133,12 @@ Defend, which increases the character’s defence points.
 
 UI
 
-Main menu:
-
 The main menu:
 In these menu the player can access the following buttons:
-New game: These button will be used to start a new story from scratch.
-Load game: These button will load the current save file.
-Settings: These button will lead to the settings menu, these menu will allow to lower or raise the sound/music volume.
-Exit game: These button will exit the game.
+New game: This button will be used to start a new story from scratch.
+Load game: This button will load the current save file.
+Settings: This button will lead to the settings menu, these menu will allow to lower or raise the sound/music volume.
+Exit game: This button will exit the game.
 
 In game menu
 
@@ -77,10 +146,11 @@ The player will have two main menus out of combat, the options menu and the game
 
 Options:
 In these menu the player can access the following buttons:
-These button will load the current save file.
+This button will load the current save file.
 Save game: The player saves the game
-Settings: These button will lead to the settings menu, these menu will allow to lower or raise the sound/music volume.
-Exit game: These button will exit the game.
+Settings: This button will lead to the settings menu, these menu will allow to lower or raise the sound/music volume.
+Exit game: This button will exit the game.
+
 
 Game menu:
 The game menu will have the following buttons:
